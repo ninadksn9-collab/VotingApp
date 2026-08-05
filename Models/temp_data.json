@@ -1,0 +1,17 @@
+{
+    "name": "Narendra Modi",
+    "Party": "BJP",
+    "age": 71,
+    "votes": [
+        {
+        "user": "",
+        "votedAt": ""
+    },
+    {
+        "user": "",
+        "votedAt": ""
+    }
+],
+"voteCount": 2
+
+}
